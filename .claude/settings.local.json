@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(planning-with-files:planning-with-files)",
+      "Bash(npm install:*)",
+      "Bash(timeout 5 npm start:*)",
+      "Bash(curl:*)",
+      "Bash(pkill:*)",
+      "Bash(taskkill:*)",
+      "Bash(netstat:*)",
+      "Bash(node test-e2e.js)",
+      "Bash(git add:*)",
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash(powershell:*)"
+    ]
+  }
+}

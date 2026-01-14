@@ -1,0 +1,26 @@
+/**
+ * Delete Confirmation Component Styles
+ */
+
+.delete-confirmation-text {
+  font-size: 15px;
+  color: var(--text-color);
+  margin-bottom: 8px;
+}
+
+.delete-task-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-color);
+  margin: 12px 0;
+  padding: 12px;
+  background: var(--border-color);
+  border-radius: 4px;
+}
+
+.delete-warning {
+  font-size: 14px;
+  color: var(--danger-color);
+  font-weight: 500;
+  margin: 0;
+}
